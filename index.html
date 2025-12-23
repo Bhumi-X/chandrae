@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHANDU (CHANDRA)™ — Match Countdown</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1103873605121717');
+fbq('track', 'PageView');
+</script>
+
+<style>
+:root{--accent:#ff2b2b; --gold: #d4af37}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:Montserrat;color:#fff}
+
+.bg{
+position:fixed;inset:0;
+background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.75)),
+url("https://i.ibb.co/QZrRMby/background.jpg");
+background-size:cover;background-position:center;z-index:-2
+}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:-1}
+
+.wrap{
+min-height:100vh;display:flex;flex-direction:column;
+align-items:center;justify-content:center;text-align:center;padding:24px
+}
+
+/* ⭐ PREMIUM LOGO BOX (No Rotating Glow) */
+.logo-box-premium {
+    position: relative;
+    padding: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 3px solid var(--gold); /* Royal Gold Border */
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4); /* Soft Gold Shine */
+    margin-bottom: 18px;
+}
+.logo-box-premium img{
+    height: 90px;
+    display: block;
+}
+
+/* 🔥 ROTATING GLOW (Sirf Timer ke liye) */
+.glow-wrap{
+position:relative;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+}
+.glow-wrap::before{
+content:"";
+position:absolute;
+inset:-6px;
+border-radius:50%;
+background:conic-gradient(
+#ff0000,#ffae00,#00ffea,#0066ff,#b400ff,#ff0000
+);
+filter:blur(10px);
+animation:spin 3s linear infinite;
+z-index:-1;
+}
+@keyframes spin{
+100%{transform:rotate(360deg)}
+}
+
+/* TITLE */
+h1{font-family:Cinzel;font-size:26px;margin:6px 0; color: #f1c40f;}
+.subtitle{font-size:13px;opacity:.9; letter-spacing: 2px; font-weight: 600;}
+
+/* TIMERS */
+.timers{display:flex;gap:22px;margin:26px 0}
+
+.dial{
+width:110px;height:110px;border-radius:50%;
+background:radial-gradient(circle at 30% 20%,#333,#000);
+border: 1px solid rgba(255,255,255,0.2);
+display:flex;flex-direction:column;align-items:center;justify-content:center;
+position:relative;
+}
+.time{font-size:40px;font-weight:800}
+.label{font-size:10px; letter-spacing: 1px}
+
+/* BUTTON */
+.btn{
+margin-top:20px;
+display:inline-flex;align-items:center;gap:10px;
+padding:16px 35px;border-radius:40px;
+background:linear-gradient(135deg,#ffd700,#b8860b); /* Gold Gradient Button */
+color:#000;text-decoration:none;font-weight:900;
+box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+animation:pulse 1.5s infinite
+}
+@keyframes pulse{50%{transform:scale(1.05)}}
+
+.live{
+background:linear-gradient(135deg,#ff0000,#990000)!important;
+color: #fff !important;
+animation:blink 1s infinite
+}
+@keyframes blink{50%{opacity:.7}}
+
+.ad{
+position:fixed;bottom:0;left:0;right:0;
+background:rgba(0,0,0,0.8);padding:8px;font-size:11px;font-weight:400; opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1103873605121717&ev=PageView&noscript=1"/>
+</noscript>
+
+<div class="bg"></div><div class="overlay"></div>
+
+<main class="wrap">
+
+<div class="logo-box-premium">
+    <img src="https://i.ibb.co/TBnRgy8Y/logo.png" alt="Logo">
+</div>
+
+<h1>👑 CHANDU (CHANDRA)™ 👑</h1>
+<div class="subtitle">CRICKET KI DUNIYA KA BADSHAH</div>
+
+<div class="timers">
+
+  <div class="glow-wrap">
+    <div class="dial">
+      <div class="time" id="m">01</div>
+      <div class="label">MINUTES</div>
+    </div>
+  </div>
+<div class="glow-wrap">
+    <div class="dial">
+      <div class="time" id="s">00</div>
+      <div class="label">SECONDS</div>
+    </div>
+  </div>
+
+</div>
+
+<div style="font-weight: 600; color: #ffd700;">India's Most Accurate Telegram Channel</div>
+<div style="margin-top:10px; font-size: 14px; line-height: 1.6;">
+<span style="background: rgba(255,255,255,0.1); padding: 2px 8px; border-radius: 4px;">72/74 IPL Match Pass ⚡</span><br>
+<span style="background: rgba(255,255,255,0.1); padding: 2px 8px; border-radius: 4px;">30/32 TNPL Match Pass ⚡</span>
+</div>
+
+<a id="joinBtn" class="btn" href="https://t.me/+2a5xZ_tOTRpiNDg9" target="_blank">
+🚀 SUBSCRIBE NOW
+</a>
+
+<br><br><b style="color: #ffd700;">💰 MAUKA HAI CRORE KAMANE KA 💰</b>
+
+</main>
+
+<div class="ad">Advertisement By @Ravanoma0</div>
+
+<script>
+// 🔥 FIXED 1 MINUTE
+let seconds = 60;
+const s = document.getElementById("s");
+const btn = document.getElementById("joinBtn");
+let liveTracked=false;
+
+setInterval(()=>{
+  seconds--;
+  if(seconds<=0){
+    s.textContent="00";
+    btn.textContent="🔴 LIVE — JOIN NOW";
+    btn.classList.add("live");
+    if(!liveTracked && typeof fbq==="function"){
+      fbq('track','ViewContent',{content_name:'Match Live'});
+      liveTracked=true;
+    }
+    return;
+  }
+  s.textContent = String(seconds).padStart(2,"0");
+},1000);
+
+btn.addEventListener("click",()=>{
+  if(typeof fbq==="function"){
+    fbq('track','Lead',{content_name:'Telegram Join'});
+  }
+});
+</script>
+
+</body>
+</html>
